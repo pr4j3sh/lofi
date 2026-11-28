@@ -34,6 +34,16 @@ export default function CreatorLinks({ className = '' }: CreatorLinksProps) {
         <span>pr4j3sh</span>
       </a>
       <a
+        href="https://chatw4j3.vercel.app/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="chat"
+        title="chat"
+      >
+        <span style={{ fontSize: 14, lineHeight: 1 }} aria-hidden="true">↗</span>
+        <span>chat</span>
+      </a>
+      <a
         href="https://github.com/pr4j3sh/lofi"
         target="_blank"
         rel="noreferrer"
